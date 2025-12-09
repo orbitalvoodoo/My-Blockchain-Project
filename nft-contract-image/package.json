@@ -1,0 +1,23 @@
+{
+  "name": "nft-contract-image",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^4.9.3",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0",
+    "form-data": "^4.0.5"
+  },
+  "type": "module",
+  "devDependencies": {
+    "hardhat": "^2.22.6"
+  }
+}
